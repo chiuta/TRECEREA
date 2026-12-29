@@ -7,7 +7,7 @@
   "color": "#5d4037",
   "data": "https://chiuta.ro/vatra-date/trecerea/",
   "tag": "vatra-trecerea",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "fields": {
     "crossing": "Tip",
     "crossing:markings": "Marcaj",
