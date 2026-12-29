@@ -1,0 +1,56 @@
+{
+ "tagline": "kalime këmbësorësh pa semafor",
+ "singular": "Kalim",
+ "fields": {
+  "crossing": "Lloji",
+  "crossing:markings": "Vijëzimi",
+  "crossing:island": "Ishull në mes",
+  "tactile_paving": "Shtrim taktil",
+  "lit": "I ndriçuar"
+ },
+ "reports": {
+  "ok": "✅ Vijëzim i dukshëm",
+  "faded": "🌫️ Vijëzim i zbehur",
+  "blocked": "🚧 Pamja ose qasja e bllokuar"
+ },
+ "landing": {
+  "headline": "Ku mund ta kalojmë rrugën?",
+  "lead": "Kalime pa semafor në Rumani, me vijëzim ose pa të, sipas OpenStreetMap. Nuk filtrohen sipas largësisë nga shkollat.",
+  "cards": [
+   [
+    "🌫️",
+    "Vijëzim i zbehur?",
+    "Raporto vijëzim të zbehur ose pamje të bllokuar."
+   ],
+   [
+    "🏝️",
+    "Hollësi të dobishme",
+    "Ishuj, ndriçim dhe shtrim taktil, aty ku janë shënuar."
+   ]
+  ],
+  "faq": [
+   [
+    "A është i sigurt një kalim në hartë?",
+    "Harta nuk mund ta dijë. Shiko para se të kalosh; në urgjenca telefono 112."
+   ],
+   [
+    "A i shkojnë raportet bashkisë ose policisë?",
+    "Jo. Për të rregulluar diçka, kontakto drejtpërdrejt autoritetet."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "uncontrolled": "i vijëzuar, pa semafor",
+  "marked": "i vijëzuar",
+  "unmarked": "pa vijëzim",
+  "zebra": "vija zebër"
+ },
+ "filters": {
+  "island": "🏝️ Me ishull",
+  "lit": "💡 I ndriçuar",
+  "tactile": "🦯 Shtrim taktil"
+ }
+}

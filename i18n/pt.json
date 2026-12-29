@@ -1,0 +1,56 @@
+{
+ "tagline": "passadeiras sem semáforos",
+ "singular": "Passadeira",
+ "fields": {
+  "crossing": "Tipo",
+  "crossing:markings": "Marcação",
+  "crossing:island": "Ilhéu central",
+  "tactile_paving": "Pavimento tátil",
+  "lit": "Iluminada"
+ },
+ "reports": {
+  "ok": "✅ Marcação visível",
+  "faded": "🌫️ Marcação gasta",
+  "blocked": "🚧 Vista ou acesso tapados"
+ },
+ "landing": {
+  "headline": "Onde podemos atravessar?",
+  "lead": "Travessias sem semáforos na Roménia, marcadas ou não, segundo o OpenStreetMap. Não são filtradas pela distância às escolas.",
+  "cards": [
+   [
+    "🌫️",
+    "Marcação gasta?",
+    "Reporta uma marcação apagada ou a visibilidade tapada."
+   ],
+   [
+    "🏝️",
+    "Detalhes úteis",
+    "Ilhéus, iluminação e pavimento tátil, quando marcados."
+   ]
+  ],
+  "faq": [
+   [
+    "Uma passadeira no mapa é segura?",
+    "O mapa não o pode dizer. Olha antes de atravessar; numa emergência, liga 112."
+   ],
+   [
+    "Os reportes chegam à câmara ou à polícia?",
+    "Não. Para resolver um problema, contacta diretamente as autoridades."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "uncontrolled": "marcada, sem semáforos",
+  "marked": "marcada",
+  "unmarked": "não marcada",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ Com ilhéu",
+  "lit": "💡 Iluminada",
+  "tactile": "🦯 Piso tátil"
+ }
+}

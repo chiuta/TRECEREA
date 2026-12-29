@@ -1,0 +1,56 @@
+{
+ "tagline": "pješački prijelazi bez semafora",
+ "singular": "Prijelaz",
+ "fields": {
+  "crossing": "Vrsta",
+  "crossing:markings": "Oznake",
+  "crossing:island": "Središnji otok",
+  "tactile_paving": "Taktilne površine",
+  "lit": "Osvijetljeno"
+ },
+ "reports": {
+  "ok": "✅ Oznake vidljive",
+  "faded": "🌫️ Oznake izblijedjele",
+  "blocked": "🚧 Zaklonjen pogled ili prolaz"
+ },
+ "landing": {
+  "headline": "Gdje možemo prijeći?",
+  "lead": "Prijelazi bez semafora u Rumunjskoj, označeni ili neoznačeni, prema OpenStreetMap. Nisu filtrirani prema udaljenosti od škola.",
+  "cards": [
+   [
+    "🌫️",
+    "Izblijedjele oznake?",
+    "Prijavi izblijedjele oznake ili zaklonjen pogled."
+   ],
+   [
+    "🏝️",
+    "Korisne pojedinosti",
+    "Pješački otoci, rasvjeta i taktilne površine, gdje je označeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Je li prijelaz na karti siguran?",
+    "Karta to ne može znati. Pogledaj prije nego što prijeđeš; u hitnom slučaju nazovi 112."
+   ],
+   [
+    "Stižu li prijave gradskoj upravi ili policiji?",
+    "Ne. Da se nešto popravi, obrati se izravno nadležnima."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "djelomično",
+  "uncontrolled": "označen, bez semafora",
+  "marked": "označen",
+  "unmarked": "neoznačen",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ S otokom",
+  "lit": "💡 Osvijetljeno",
+  "tactile": "🦯 Taktilne površine"
+ }
+}

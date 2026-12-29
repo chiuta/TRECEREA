@@ -1,0 +1,56 @@
+{
+ "tagline": "transirejoj sen trafiklumoj",
+ "singular": "Transirejo",
+ "fields": {
+  "crossing": "Speco",
+  "crossing:markings": "Markado",
+  "crossing:island": "Meza insulo",
+  "tactile_paving": "Palpebla pavimo",
+  "lit": "Lumigita"
+ },
+ "reports": {
+  "ok": "✅ Markado videbla",
+  "faded": "🌫️ Markado forviŝita",
+  "blocked": "🚧 Vido aŭ aliro barita"
+ },
+ "landing": {
+  "headline": "Kie ni povas transiri?",
+  "lead": "Transirejoj sen trafiklumoj en Rumanio, markitaj aŭ nemarkitaj, laŭ OpenStreetMap. Ili ne estas filtritaj laŭ distanco de lernejoj.",
+  "cards": [
+   [
+    "🌫️",
+    "Forviŝita markado?",
+    "Raportu forviŝitan markadon aŭ baritan vidon."
+   ],
+   [
+    "🏝️",
+    "Utilaj detaloj",
+    "Insuloj, lumigado kaj palpebla pavimo, kie markite."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu transirejo sur la mapo estas sekura?",
+    "La mapo ne povas scii tion. Rigardu antaŭ ol transiri; en krizo voku 112."
+   ],
+   [
+    "Ĉu raportoj atingas la urbodomon aŭ la policon?",
+    "Ne. Por ke io estu riparita, kontaktu rekte la aŭtoritatojn."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "uncontrolled": "markita, sen trafiklumoj",
+  "marked": "markita",
+  "unmarked": "nemarkita",
+  "zebra": "zebrostria"
+ },
+ "filters": {
+  "island": "🏝️ Kun insulo",
+  "lit": "💡 Lumigita",
+  "tactile": "🦯 Palpebla pavimo"
+ }
+}

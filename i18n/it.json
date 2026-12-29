@@ -1,0 +1,56 @@
+{
+ "tagline": "strisce pedonali senza semaforo",
+ "singular": "Attraversamento",
+ "fields": {
+  "crossing": "Tipo",
+  "crossing:markings": "Segnaletica",
+  "crossing:island": "Isola centrale",
+  "tactile_paving": "Percorso tattile",
+  "lit": "Illuminato"
+ },
+ "reports": {
+  "ok": "✅ Strisce visibili",
+  "faded": "🌫️ Strisce sbiadite",
+  "blocked": "🚧 Vista o accesso ostruiti"
+ },
+ "landing": {
+  "headline": "Dove possiamo attraversare?",
+  "lead": "Attraversamenti senza semaforo in Romania, segnati o non segnati, secondo OpenStreetMap. Non sono filtrati per distanza dalle scuole.",
+  "cards": [
+   [
+    "🌫️",
+    "Strisce sbiadite?",
+    "Segnala strisce sbiadite o una visuale ostruita."
+   ],
+   [
+    "🏝️",
+    "Dettagli utili",
+    "Isole salvagente, illuminazione e percorsi tattili, dove indicati."
+   ]
+  ],
+  "faq": [
+   [
+    "Un attraversamento sulla mappa è sicuro?",
+    "La mappa non può dirlo. Guarda prima di attraversare; in caso di emergenza chiama il 112."
+   ],
+   [
+    "Le segnalazioni arrivano al municipio o alla polizia?",
+    "No. Per far risolvere un problema, contatta direttamente le autorità."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "uncontrolled": "segnato, senza semaforo",
+  "marked": "segnato",
+  "unmarked": "non segnato",
+  "zebra": "strisce pedonali"
+ },
+ "filters": {
+  "island": "🏝️ Con isola",
+  "lit": "💡 Illuminato",
+  "tactile": "🦯 Percorso tattile"
+ }
+}

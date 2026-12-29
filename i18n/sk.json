@@ -1,0 +1,56 @@
+{
+ "tagline": "priechody pre chodcov bez semaforov",
+ "singular": "Priechod",
+ "fields": {
+  "crossing": "Typ",
+  "crossing:markings": "Vodorovné značenie",
+  "crossing:island": "Stredový ostrovček",
+  "tactile_paving": "Dlažba pre nevidiacich",
+  "lit": "Osvetlený"
+ },
+ "reports": {
+  "ok": "✅ Značenie viditeľné",
+  "faded": "🌫️ Značenie vyblednuté",
+  "blocked": "🚧 Zakrytý výhľad či prístup"
+ },
+ "landing": {
+  "headline": "Kadiaľ prejsť cez cestu?",
+  "lead": "Priechody bez semaforov v Rumunsku, vyznačené aj nevyznačené, podľa OpenStreetMap. Nie sú filtrované podľa vzdialenosti od škôl.",
+  "cards": [
+   [
+    "🌫️",
+    "Vyblednuté značenie?",
+    "Nahlás vyblednuté značenie alebo zakrytý výhľad."
+   ],
+   [
+    "🏝️",
+    "Užitočné detaily",
+    "Ostrovčeky, osvetlenie a dlažba pre nevidiacich, ak sú označené."
+   ]
+  ],
+  "faq": [
+   [
+    "Je priechod na mape bezpečný?",
+    "To mapa nevie povedať. Pred prechádzaním sa rozhliadni; v núdzi volaj 112."
+   ],
+   [
+    "Dostanú sa hlásenia na mestský úrad alebo políciu?",
+    "Nie. Ak chceš nápravu, obráť sa priamo na úrady."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "áno",
+  "no": "nie",
+  "limited": "obmedzene",
+  "uncontrolled": "vyznačený, bez semaforu",
+  "marked": "vyznačený",
+  "unmarked": "nevyznačený",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ S ostrovčekom",
+  "lit": "💡 Osvetlené",
+  "tactile": "🦯 Vodiace prvky"
+ }
+}

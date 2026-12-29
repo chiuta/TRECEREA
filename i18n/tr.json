@@ -1,0 +1,56 @@
+{
+ "tagline": "trafik ışıksız yaya geçitleri",
+ "singular": "Yaya geçidi",
+ "fields": {
+  "crossing": "Tür",
+  "crossing:markings": "Çizgiler",
+  "crossing:island": "Orta refüj",
+  "tactile_paving": "Hissedilebilir yüzey",
+  "lit": "Aydınlatmalı"
+ },
+ "reports": {
+  "ok": "✅ Çizgiler görünüyor",
+  "faded": "🌫️ Çizgiler silinmiş",
+  "blocked": "🚧 Görüş ya da erişim kapalı"
+ },
+ "landing": {
+  "headline": "Karşıya nereden geçeriz?",
+  "lead": "OpenStreetMap'e göre Romanya'daki trafik ışıksız, çizgili ya da çizgisiz yaya geçitleri. Okullara uzaklığa göre filtrelenmez.",
+  "cards": [
+   [
+    "🌫️",
+    "Çizgiler silik mi?",
+    "Silinmiş çizgileri ya da kapanan görüşü bildir."
+   ],
+   [
+    "🏝️",
+    "Yararlı ayrıntılar",
+    "Etiketlendiği yerlerde refüj, aydınlatma ve hissedilebilir yüzey."
+   ]
+  ],
+  "faq": [
+   [
+    "Haritadaki bir geçit güvenli mi?",
+    "Harita bunu bilemez. Geçmeden önce bak; acil durumda 112'yi ara."
+   ],
+   [
+    "Bildirimler belediyeye ya da polise ulaşır mı?",
+    "Hayır. Bir şeyin düzeltilmesi için doğrudan yetkililere başvur."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "uncontrolled": "çizgili, ışıksız",
+  "marked": "çizgili",
+  "unmarked": "çizgisiz",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ Refüjlü",
+  "lit": "💡 Aydınlatmalı",
+  "tactile": "🦯 Hissedilebilir yüzey"
+ }
+}

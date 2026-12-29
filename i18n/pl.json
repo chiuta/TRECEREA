@@ -1,0 +1,56 @@
+{
+ "tagline": "przejścia dla pieszych bez świateł",
+ "singular": "Przejście",
+ "fields": {
+  "crossing": "Typ",
+  "crossing:markings": "Oznakowanie",
+  "crossing:island": "Wysepka",
+  "tactile_paving": "Ścieżka dotykowa",
+  "lit": "Oświetlone"
+ },
+ "reports": {
+  "ok": "✅ Pasy widoczne",
+  "faded": "🌫️ Pasy starte",
+  "blocked": "🚧 Zasłonięta widoczność lub dojście"
+ },
+ "landing": {
+  "headline": "Gdzie przejść przez ulicę?",
+  "lead": "Przejścia bez sygnalizacji w Rumunii, oznakowane i nieoznakowane, według OpenStreetMap. Nie są filtrowane według odległości od szkół.",
+  "cards": [
+   [
+    "🌫️",
+    "Starte pasy?",
+    "Zgłoś starte oznakowanie lub zasłoniętą widoczność."
+   ],
+   [
+    "🏝️",
+    "Przydatne szczegóły",
+    "Wysepki, oświetlenie i ścieżki dotykowe, jeśli oznaczono."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy przejście z mapy jest bezpieczne?",
+    "Mapa tego nie wie. Rozejrzyj się przed przejściem; w nagłym wypadku dzwoń pod 112."
+   ],
+   [
+    "Czy zgłoszenia trafiają do urzędu lub na policję?",
+    "Nie. Aby coś naprawiono, skontaktuj się bezpośrednio z władzami."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "uncontrolled": "oznakowane, bez świateł",
+  "marked": "oznakowane",
+  "unmarked": "nieoznakowane",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ Z wysepką",
+  "lit": "💡 Oświetlone",
+  "tactile": "🦯 Ścieżka dotykowa"
+ }
+}

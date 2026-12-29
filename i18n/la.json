@@ -1,0 +1,56 @@
+{
+ "tagline": "transitus pedestres sine semaphoris",
+ "singular": "Transitus",
+ "fields": {
+  "crossing": "Genus",
+  "crossing:markings": "Signa picta",
+  "crossing:island": "Insula media",
+  "tactile_paving": "Pavimentum tactile",
+  "lit": "Illuminatus"
+ },
+ "reports": {
+  "ok": "✅ Signa conspicua",
+  "faded": "🌫️ Signa evanida",
+  "blocked": "🚧 Prospectus aut aditus obstructus"
+ },
+ "landing": {
+  "headline": "Qua viam transeamus?",
+  "lead": "Transitus sine semaphoris in Romania, signati aut non signati, secundum OpenStreetMap. Non cernuntur secundum vicinitatem scholarum.",
+  "cards": [
+   [
+    "🌫️",
+    "Signa evanida?",
+    "Nuntia signa evanida aut prospectum impeditum."
+   ],
+   [
+    "🏝️",
+    "Singula utilia",
+    "Insulae, lumina et pavimentum tactile, ubi notata."
+   ]
+  ],
+  "faq": [
+   [
+    "Estne transitus in tabula tutus?",
+    "Tabula id dicere non potest. Circumspice antequam transeas; in periculo voca 112."
+   ],
+   [
+    "Perveniuntne nuntii ad curiam aut vigiles?",
+    "Minime. Ut aliquid reficiatur, magistratus directe adi."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "uncontrolled": "signatus, sine semaphoris",
+  "marked": "signatus",
+  "unmarked": "non signatus",
+  "zebra": "virgatus"
+ },
+ "filters": {
+  "island": "🏝️ Cum insula",
+  "lit": "💡 Illuminatus",
+  "tactile": "🦯 Pavimentum tactile"
+ }
+}

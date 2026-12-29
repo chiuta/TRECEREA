@@ -1,0 +1,56 @@
+{
+ "tagline": "přechody pro chodce bez semaforů",
+ "singular": "Přechod",
+ "fields": {
+  "crossing": "Typ",
+  "crossing:markings": "Značení",
+  "crossing:island": "Středový ostrůvek",
+  "tactile_paving": "Hmatová dlažba",
+  "lit": "Osvětlení"
+ },
+ "reports": {
+  "ok": "✅ Značení viditelné",
+  "faded": "🌫️ Značení vybledlé",
+  "blocked": "🚧 Zakrytý výhled či přístup"
+ },
+ "landing": {
+  "headline": "Kde můžeme přejít?",
+  "lead": "Přechody bez semaforů v Rumunsku, se značením i bez, podle OpenStreetMap. Nejsou filtrované podle vzdálenosti od škol.",
+  "cards": [
+   [
+    "🌫️",
+    "Vybledlé značení?",
+    "Nahlaste vybledlé značení nebo zakrytý výhled."
+   ],
+   [
+    "🏝️",
+    "Užitečné údaje",
+    "Ostrůvky, osvětlení a hmatová dlažba, pokud je to vyznačeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Je přechod na mapě bezpečný?",
+    "To mapa nepozná. Než vstoupíte do vozovky, rozhlédněte se; v tísni volejte 112."
+   ],
+   [
+    "Dostanou se hlášení na radnici nebo policii?",
+    "Ne. Chcete-li něco nechat opravit, obraťte se přímo na úřady."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "uncontrolled": "se značením, bez semaforu",
+  "marked": "se značením",
+  "unmarked": "bez značení",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ S ostrůvkem",
+  "lit": "💡 Osvětlené",
+  "tactile": "🦯 Hmatová dlažba"
+ }
+}

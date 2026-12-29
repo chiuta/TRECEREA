@@ -1,0 +1,56 @@
+{
+ "tagline": "svetoforsız piyade keçitleri",
+ "singular": "Piyade keçidi",
+ "fields": {
+  "crossing": "Çeşit",
+  "crossing:markings": "Belgiler",
+  "crossing:island": "Orta adacıq",
+  "tactile_paving": "Taktil yol",
+  "lit": "Yarıqlandırılğan"
+ },
+ "reports": {
+  "ok": "✅ Belgiler körüne",
+  "faded": "🌫️ Belgiler silingen",
+  "blocked": "🚧 Körüniş yaki yol qapalı"
+ },
+ "landing": {
+  "headline": "Soqaqnı qaydan keçeyik?",
+  "lead": "Romaniyada svetoforsız, belgilengen yaki belgilenmegen piyade keçitleri, OpenStreetMap boyunca. Olar mekteplerge yaqınlığına köre süzülmegen.",
+  "cards": [
+   [
+    "🌫️",
+    "Belgiler silingenmi?",
+    "Silingen belgilerni yaki qapalı körünişni bildir."
+   ],
+   [
+    "🏝️",
+    "Faydalı tafsilât",
+    "Adacıq, yarıqlandırma ve taktil yol, belgilengen yerde."
+   ]
+  ],
+  "faq": [
+   [
+    "Haritadaki keçit havfsızmı?",
+    "Harita buña cevap berip olamaz. Keçmezden evel etrafqa baq; aşığıç halda 112-ge telefon et."
+   ],
+   [
+    "Haberler belediyege yaki politsiyağa bara mı?",
+    "Yoq. Bir şeyni tüzettirmek içün doğrudan akimiyetke muracaat et."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "uncontrolled": "belgilengen, svetoforsız",
+  "marked": "belgilengen",
+  "unmarked": "belgilenmegen",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ Adacıqlı",
+  "lit": "💡 Yarıqlı",
+  "tactile": "🦯 Taktil yol"
+ }
+}

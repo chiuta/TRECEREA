@@ -1,0 +1,56 @@
+{
+ "tagline": "pasos de peatones sin semáforo",
+ "singular": "Paso de peatones",
+ "fields": {
+  "crossing": "Tipo",
+  "crossing:markings": "Señalización",
+  "crossing:island": "Isleta central",
+  "tactile_paving": "Pavimento táctil",
+  "lit": "Iluminado"
+ },
+ "reports": {
+  "ok": "✅ Pintura visible",
+  "faded": "🌫️ Pintura borrada",
+  "blocked": "🚧 Vista o acceso tapados"
+ },
+ "landing": {
+  "headline": "¿Por dónde podemos cruzar?",
+  "lead": "Pasos sin semáforo de Rumanía, señalizados o no, según OpenStreetMap. No se filtran por distancia a colegios.",
+  "cards": [
+   [
+    "🌫️",
+    "¿Pintura borrada?",
+    "Informa de marcas borradas o de falta de visibilidad."
+   ],
+   [
+    "🏝️",
+    "Detalles útiles",
+    "Isletas, iluminación y pavimento táctil, cuando está indicado."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Es seguro un paso que sale en el mapa?",
+    "El mapa no puede saberlo. Mira antes de cruzar; en una emergencia llama al 112."
+   ],
+   [
+    "¿Los avisos llegan al ayuntamiento o a la policía?",
+    "No. Para que se arregle algo, contacta directamente con las autoridades."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado",
+  "uncontrolled": "señalizado, sin semáforo",
+  "marked": "señalizado",
+  "unmarked": "sin señalizar",
+  "zebra": "paso de cebra"
+ },
+ "filters": {
+  "island": "🏝️ Con isleta",
+  "lit": "💡 Iluminado",
+  "tactile": "🦯 Pavimento táctil"
+ }
+}

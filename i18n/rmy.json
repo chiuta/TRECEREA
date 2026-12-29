@@ -1,0 +1,56 @@
+{
+ "tagline": "dromesqe nakhimata bi semaforosqo",
+ "singular": "Nakhipen",
+ "fields": {
+  "crossing": "Tipo",
+  "crossing:markings": "Śene po drom",
+  "crossing:island": "Maśkarutno ostrovo",
+  "tactile_paving": "Taktilno drom",
+  "lit": "Dudărdo"
+ },
+ "reports": {
+  "ok": "✅ E śene dićhon",
+  "faded": "🌫️ E śene xasaile",
+  "blocked": "🚧 Dikhipen vaj aresipen phandlo"
+ },
+ "landing": {
+  "headline": "Kaj śaj nakhas o drom?",
+  "lead": "Nakhimata bi semaforosqo ande Rumùnia, markome vaj bi markosqe, pala OpenStreetMap. Naj filtrime pala o duripen kaθar e śkole.",
+  "cards": [
+   [
+    "🌫️",
+    "Xasaile śene?",
+    "Phen kana e śene xasaile vaj o dikhipen si phandlo."
+   ],
+   [
+    "🏝️",
+    "Laććhe detàlie",
+    "Ostrovur, dud thaj taktilno drom, kaj si markome."
+   ]
+  ],
+  "faq": [
+   [
+    "Jekh nakhipen pe harta si bi darako?",
+    "I harta naśti phenel. Dikh anglal te nakhes; ande urʒènca akhar 112."
+   ],
+   [
+    "E raportură aresen ande primària vaj ande policìa?",
+    "Na. Te kames te laććharel pes vareso, ʒa vortă kaθe e autoritetur."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "uncontrolled": "markome, bi semaforosqo",
+  "marked": "markome",
+  "unmarked": "bi markosqo",
+  "zebra": "zèbra"
+ },
+ "filters": {
+  "island": "🏝️ Ostrovosa",
+  "lit": "💡 Dudărde",
+  "tactile": "🦯 Taktilno drom"
+ }
+}
