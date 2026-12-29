@@ -1,0 +1,310 @@
+{
+  "id": "trecerea",
+  "name": "TRECEREA",
+  "tagline": "treceri de pietoni fără semafor",
+  "singular": "Trecere de pietoni",
+  "icon": "🚸",
+  "color": "#5d4037",
+  "data": "https://chiuta.ro/vatra-date/trecerea/",
+  "tag": "vatra-trecerea",
+  "version": "0.6.0",
+  "fields": {
+    "crossing": "Tip",
+    "crossing:markings": "Marcaj",
+    "crossing:island": "Refugiu la mijloc",
+    "tactile_paving": "Pavaj tactil",
+    "lit": "Iluminat"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "uncontrolled": "marcată, fără semafor",
+    "marked": "marcată",
+    "unmarked": "nemarcată",
+    "zebra": "zebră"
+  },
+  "reports": {
+    "ok": "✅ Marcaj vizibil",
+    "faded": "🌫️ Marcaj șters",
+    "blocked": "🚧 Vizibilitate sau acces blocat"
+  },
+  "bad": [
+    "faded",
+    "blocked"
+  ],
+  "filters": [
+    {
+      "id": "island",
+      "tag": "crossing:island",
+      "value": "yes",
+      "label": "🏝️ Cu refugiu"
+    },
+    {
+      "id": "lit",
+      "tag": "lit",
+      "value": "yes",
+      "label": "💡 Iluminată"
+    },
+    {
+      "id": "tactile",
+      "tag": "tactile_paving",
+      "value": "yes",
+      "label": "🦯 Pavaj tactil"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "pedestrian crossings without traffic lights",
+      "singular": "Crossing",
+      "fields": {
+        "crossing": "Type",
+        "crossing:markings": "Markings",
+        "crossing:island": "Central island",
+        "tactile_paving": "Tactile paving",
+        "lit": "Lit"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "uncontrolled": "marked, no traffic lights",
+        "marked": "marked",
+        "unmarked": "unmarked",
+        "zebra": "zebra"
+      },
+      "reports": {
+        "ok": "✅ Markings visible",
+        "faded": "🌫️ Markings faded",
+        "blocked": "🚧 View or access blocked"
+      },
+      "filters": {
+        "island": "🏝️ With island",
+        "lit": "💡 Lit",
+        "tactile": "🦯 Tactile paving"
+      }
+    },
+    "hu": {
+      "tagline": "jelzőlámpa nélküli gyalogátkelők",
+      "singular": "Gyalogátkelő",
+      "fields": {
+        "crossing": "Típus",
+        "crossing:markings": "Útburkolati jel",
+        "crossing:island": "Középsziget",
+        "tactile_paving": "Vakvezető burkolat",
+        "lit": "Megvilágított"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "uncontrolled": "kijelölt, lámpa nélkül",
+        "marked": "kijelölt",
+        "unmarked": "jelöletlen",
+        "zebra": "zebra"
+      },
+      "reports": {
+        "ok": "✅ Jól látható",
+        "faded": "🌫️ Lekopott jelzés",
+        "blocked": "🚧 Eltakart vagy elzárt"
+      },
+      "filters": {
+        "island": "🏝️ Középszigettel",
+        "lit": "💡 Megvilágított",
+        "tactile": "🦯 Vakvezető sáv"
+      }
+    },
+    "de": {
+      "tagline": "Fußgängerüberwege ohne Ampel",
+      "singular": "Überweg",
+      "fields": {
+        "crossing": "Art",
+        "crossing:markings": "Markierung",
+        "crossing:island": "Mittelinsel",
+        "tactile_paving": "Blindenleitsystem",
+        "lit": "Beleuchtet"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "uncontrolled": "markiert, ohne Ampel",
+        "marked": "markiert",
+        "unmarked": "unmarkiert",
+        "zebra": "Zebrastreifen"
+      },
+      "reports": {
+        "ok": "✅ Markierung sichtbar",
+        "faded": "🌫️ Markierung verblasst",
+        "blocked": "🚧 Sicht oder Zugang blockiert"
+      },
+      "filters": {
+        "island": "🏝️ Mit Mittelinsel",
+        "lit": "💡 Beleuchtet",
+        "tactile": "🦯 Blindenleitsystem"
+      }
+    },
+    "fr": {
+      "tagline": "passages piétons sans feux",
+      "singular": "Passage piéton",
+      "fields": {
+        "crossing": "Type",
+        "crossing:markings": "Marquage",
+        "crossing:island": "Îlot central",
+        "tactile_paving": "Bandes podotactiles",
+        "lit": "Éclairé"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "uncontrolled": "marqué, sans feux",
+        "marked": "marqué",
+        "unmarked": "non marqué",
+        "zebra": "zébré"
+      },
+      "reports": {
+        "ok": "✅ Marquage visible",
+        "faded": "🌫️ Marquage effacé",
+        "blocked": "🚧 Vue ou accès bloqué"
+      },
+      "filters": {
+        "island": "🏝️ Avec îlot",
+        "lit": "💡 Éclairé",
+        "tactile": "🦯 Podotactile"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Pe unde trecem strada?",
+      "lead": "Treceri de pietoni fără semafor din România, marcate sau nemarcate, după OpenStreetMap. Nu sunt filtrate după apropierea de școli.",
+      "cards": [
+        [
+          "🌫️",
+          "Marcaj șters?",
+          "Raportezi un marcaj șters sau o vizibilitate blocată."
+        ],
+        [
+          "🏝️",
+          "Detalii utile",
+          "Refugiu, iluminat și pavaj tactil, unde sunt marcate."
+        ]
+      ],
+      "faq": [
+        [
+          "O trecere de pe hartă e sigură?",
+          "Harta nu poate spune asta. Asigură-te de fiecare dată; în urgențe sună la 112."
+        ],
+        [
+          "Raportul ajunge la primărie sau la poliție?",
+          "Nu. Pentru o problemă de rezolvat, sesizează direct autoritățile."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where can we cross?",
+      "lead": "Crossings without traffic lights in Romania, marked or unmarked, per OpenStreetMap. They are not filtered by distance to schools.",
+      "cards": [
+        [
+          "🌫️",
+          "Faded markings?",
+          "Report faded markings or a blocked view."
+        ],
+        [
+          "🏝️",
+          "Useful details",
+          "Islands, lighting and tactile paving, where tagged."
+        ]
+      ],
+      "faq": [
+        [
+          "Is a crossing on the map safe?",
+          "The map cannot tell. Look before you cross; in an emergency call 112."
+        ],
+        [
+          "Do reports reach the city hall or police?",
+          "No. To get something fixed, contact the authorities directly."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol menjünk át?",
+      "lead": "Romániai jelzőlámpa nélküli gyalogátkelők, jelöltek és jelöletlenek, az OpenStreetMap szerint. Nincsenek iskolaközelség szerint szűrve.",
+      "cards": [
+        [
+          "🌫️",
+          "Lekopott jelzés?",
+          "Jelentsd a kopott festést vagy az eltakart kilátást."
+        ],
+        [
+          "🏝️",
+          "Hasznos részletek",
+          "Középsziget, világítás és vakvezető sáv, ahol jelölték."
+        ]
+      ],
+      "faq": [
+        [
+          "Biztonságos a térképen lévő átkelő?",
+          "Ezt a térkép nem tudja. Mindig nézz körül; vészhelyzetben hívd a 112-t."
+        ],
+        [
+          "Eljut a jelentés a hivatalhoz vagy a rendőrséghez?",
+          "Nem. Javításért fordulj közvetlenül a hatóságokhoz."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo gehen wir rüber?",
+      "lead": "Überwege ohne Ampel in Rumänien, markiert oder unmarkiert, laut OpenStreetMap. Nicht nach Schulnähe gefiltert.",
+      "cards": [
+        [
+          "🌫️",
+          "Markierung verblasst?",
+          "Verblasste Markierung oder blockierte Sicht melden."
+        ],
+        [
+          "🏝️",
+          "Nützliche Details",
+          "Mittelinsel, Beleuchtung und Leitsystem, soweit erfasst."
+        ]
+      ],
+      "faq": [
+        [
+          "Ist ein Überweg auf der Karte sicher?",
+          "Das kann die Karte nicht sagen. Immer schauen; im Notfall 112."
+        ],
+        [
+          "Gehen Meldungen an Stadt oder Polizei?",
+          "Nein. Für Abhilfe direkt an die Behörden wenden."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où traverser ?",
+      "lead": "Passages sans feux en Roumanie, marqués ou non, selon OpenStreetMap. Ils ne sont pas filtrés selon la proximité d’écoles.",
+      "cards": [
+        [
+          "🌫️",
+          "Marquage effacé ?",
+          "Signalez un marquage effacé ou une vue bouchée."
+        ],
+        [
+          "🏝️",
+          "Détails utiles",
+          "Îlot, éclairage et podotactiles, quand c’est indiqué."
+        ]
+      ],
+      "faq": [
+        [
+          "Un passage de la carte est-il sûr ?",
+          "La carte ne peut pas le dire. Regardez avant de traverser ; urgence : 112."
+        ],
+        [
+          "Les signalements arrivent-ils à la mairie ou à la police ?",
+          "Non. Pour une réparation, contactez directement les autorités."
+        ]
+      ]
+    }
+  }
+}
