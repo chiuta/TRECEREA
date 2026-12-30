@@ -1,0 +1,56 @@
+{
+ "tagline": "pješački prelazi bez semafora",
+ "singular": "Prelaz",
+ "fields": {
+  "crossing": "Vrsta",
+  "crossing:markings": "Oznake na kolovozu",
+  "crossing:island": "Pješačko ostrvo",
+  "tactile_paving": "Taktilne staze",
+  "lit": "Osvijetljeno"
+ },
+ "reports": {
+  "ok": "✅ Oznake vidljive",
+  "faded": "🌫️ Oznake izblijedjele",
+  "blocked": "🚧 Zaklonjen pogled ili blokiran pristup"
+ },
+ "landing": {
+  "headline": "Gdje možemo preći?",
+  "lead": "Prelazi bez semafora u Rumuniji, obilježeni ili neobilježeni, prema OpenStreetMap. Nisu filtrirani prema udaljenosti od škola.",
+  "cards": [
+   [
+    "🌫️",
+    "Izblijedjele oznake?",
+    "Prijavite izblijedjele oznake ili zaklonjen pogled."
+   ],
+   [
+    "🏝️",
+    "Korisni detalji",
+    "Ostrva, rasvjeta i taktilne staze, gdje je označeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li je prelaz na karti siguran?",
+    "Karta to ne može znati. Pogledajte prije nego što pređete; u hitnom slučaju nazovite 112."
+   ],
+   [
+    "Da li prijave stižu do gradske uprave ili policije?",
+    "Ne. Da bi se nešto popravilo, obratite se direktno nadležnima."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno",
+  "uncontrolled": "obilježen, bez semafora",
+  "marked": "obilježen",
+  "unmarked": "neobilježen",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ Sa ostrvom",
+  "lit": "💡 Osvijetljeno",
+  "tactile": "🦯 Taktilne staze"
+ }
+}

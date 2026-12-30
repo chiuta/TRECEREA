@@ -1,0 +1,56 @@
+{
+ "tagline": "izindawo zokuwela zabahamba ngezinyawo ezingenawo amarobhothi",
+ "singular": "Indawo yokuwela",
+ "fields": {
+  "crossing": "Uhlobo",
+  "crossing:markings": "Imidwebo yomgwaqo",
+  "crossing:island": "Isiqhingi esiphakathi",
+  "tactile_paving": "Amathayili okuthinta",
+  "lit": "Inezibani"
+ },
+ "reports": {
+  "ok": "✅ Imidwebo iyabonakala",
+  "faded": "🌫️ Imidwebo isiphelile",
+  "blocked": "🚧 Ukubona noma ukufinyelela kuvinjiwe"
+ },
+ "landing": {
+  "headline": "Singawela kuphi?",
+  "lead": "Izindawo zokuwela ezingenawo amarobhothi eRomania, ezimakwe ngemidwebo noma ezingamakiwe, ngokusho kwe-OpenStreetMap. Azihlungiwe ngokwebanga eliya ezikoleni.",
+  "cards": [
+   [
+    "🌫️",
+    "Imidwebo isiphelile?",
+    "Bika imidwebo esiphelile noma ukubona okuvinjiwe."
+   ],
+   [
+    "🏝️",
+    "Imininingwane ewusizo",
+    "Iziqhingi, izibani namathayili okuthinta, lapho kumakiwe khona."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe indawo yokuwela esemephini iphephile?",
+    "Imephu ayikwazi ukukusho lokho. Bheka ngaphambi kokuwela; esimweni esiphuthumayo shayela u-112."
+   ],
+   [
+    "Ingabe imibiko iyafika ehhovisi likamasipala noma emaphoyiseni?",
+    "Cha. Ukuze kulungiswe okuthile, xhumana neziphathimandla ngqo."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "uncontrolled": "imakiwe, awekho amarobhothi",
+  "marked": "imakiwe",
+  "unmarked": "ayimakiwe",
+  "zebra": "i-zebra crossing"
+ },
+ "filters": {
+  "island": "🏝️ Inesiqhingi",
+  "lit": "💡 Inezibani",
+  "tactile": "🦯 Amathayili okuthinta"
+ }
+}

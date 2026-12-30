@@ -1,0 +1,56 @@
+{
+ "tagline": "svetoforsuz piyada keçidləri",
+ "singular": "Keçid",
+ "fields": {
+  "crossing": "Növ",
+  "crossing:markings": "Yol nişanlanması",
+  "crossing:island": "Mərkəzi adacıq",
+  "tactile_paving": "Taktil döşəmə",
+  "lit": "İşıqlandırılıb"
+ },
+ "reports": {
+  "ok": "✅ Nişanlanma görünür",
+  "faded": "🌫️ Nişanlanma solub",
+  "blocked": "🚧 Görünüş və ya giriş qapanıb"
+ },
+ "landing": {
+  "headline": "Haradan keçə bilərik?",
+  "lead": "Rumıniyadakı svetoforsuz, nişanlanmış və ya nişanlanmamış keçidlər, OpenStreetMap üzrə. Onlar məktəblərə olan məsafəyə görə filtrlənmir.",
+  "cards": [
+   [
+    "🌫️",
+    "Solmuş nişanlanma?",
+    "Solmuş nişanlanma və ya qapanmış görünüş barədə bildirin."
+   ],
+   [
+    "🏝️",
+    "Faydalı təfərrüatlar",
+    "Adacıqlar, işıqlandırma və taktil döşəmə, qeyd edildiyi yerlərdə."
+   ]
+  ],
+  "faq": [
+   [
+    "Xəritədəki keçid təhlükəsizdirmi?",
+    "Xəritə bunu deyə bilməz. Keçməzdən əvvəl ətrafa baxın; təcili halda 112-yə zəng edin."
+   ],
+   [
+    "Bildirişlər bələdiyyəyə və ya polisə çatırmı?",
+    "Xeyr. Nəyisə düzəltdirmək üçün birbaşa səlahiyyətli orqanlarla əlaqə saxlayın."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "uncontrolled": "nişanlanmış, svetoforsuz",
+  "marked": "nişanlanmış",
+  "unmarked": "nişanlanmamış",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ Adacıqlı",
+  "lit": "💡 İşıqlandırılıb",
+  "tactile": "🦯 Taktil döşəmə"
+ }
+}

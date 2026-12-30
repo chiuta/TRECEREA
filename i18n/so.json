@@ -1,0 +1,56 @@
+{
+ "tagline": "meelaha lugtu ka gudubto ee aan nalal taraafiko lahayn",
+ "singular": "Meel laga gudbo",
+ "fields": {
+  "crossing": "Nooca",
+  "crossing:markings": "Calaamadaha rinjiga",
+  "crossing:island": "Jasiiradda dhexe",
+  "tactile_paving": "Sagxad taabasho leh (tilmaamaha indhoolaha)",
+  "lit": "Wuu iftiimsan yahay"
+ },
+ "reports": {
+  "ok": "✅ Calaamadaha way muuqdaan",
+  "faded": "🌫️ Calaamaduhu way libdheen",
+  "blocked": "🚧 Aragga ama gelitaanka waa la xiray"
+ },
+ "landing": {
+  "headline": "Xaggee ka gudbi karnaa?",
+  "lead": "Meelaha laga gudbo ee aan nalal taraafiko lahayn ee Romania, calaamadsan ama aan calaamadsanayn, sida OpenStreetMap. Laguma shaandheeyo masaafada dugsiyada.",
+  "cards": [
+   [
+    "🌫️",
+    "Calaamado libdhay?",
+    "Soo sheeg calaamado libdhay ama arag xiran."
+   ],
+   [
+    "🏝️",
+    "Faahfaahin waxtar leh",
+    "Jasiirado, iftiin iyo sagxad taabasho leh, meesha lagu calaamadiyay."
+   ]
+  ],
+  "faq": [
+   [
+    "Meel khariidadda ku taal oo laga gudbo ma ammaan baa?",
+    "Khariidaddu ma sheegi karto. Eeg intaadan gudbin; xaalad degdeg ah wac 112."
+   ],
+   [
+    "Warbixinnadu ma gaaraan xarunta degmada ama booliska?",
+    "Maya. Si wax loo hagaajiyo, maamulka si toos ah ula xiriir."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "uncontrolled": "calaamadsan, nalal taraafiko ma leh",
+  "marked": "calaamadsan",
+  "unmarked": "aan calaamadsanayn",
+  "zebra": "xariiqyo zebra"
+ },
+ "filters": {
+  "island": "🏝️ Leh jasiirad",
+  "lit": "💡 Iftiimsan",
+  "tactile": "🦯 Sagxad taabasho leh"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "tagline": "wuraren ƙetarewa marasa fitilun hanya",
+ "singular": "Wurin ƙetarewa",
+ "fields": {
+  "crossing": "Iri",
+  "crossing:markings": "Zane-zanen hanya",
+  "crossing:island": "Tsibirin tsakiyar titi",
+  "tactile_paving": "Shimfiɗar jagora ta taɓawa",
+  "lit": "Mai haske"
+ },
+ "reports": {
+  "ok": "✅ Ana ganin zanen",
+  "faded": "🌫️ Zanen ya dushe",
+  "blocked": "🚧 An toshe gani ko hanya"
+ },
+ "landing": {
+  "headline": "A ina za mu ƙetare?",
+  "lead": "Wuraren ƙetarewa marasa fitilun hanya a Romania, masu zane ko marasa zane, bisa OpenStreetMap. Ba a tace su bisa nisa daga makarantu ba.",
+  "cards": [
+   [
+    "🌫️",
+    "Zane ya dushe?",
+    "Ba da rahoton zanen da ya dushe ko gani da aka toshe."
+   ],
+   [
+    "🏝️",
+    "Cikakkun bayanai masu amfani",
+    "Tsibiran titi, haske da shimfiɗar taɓawa, inda aka yi alama."
+   ]
+  ],
+  "faq": [
+   [
+    "Wurin ƙetarewa da ke taswira yana da aminci?",
+    "Taswirar ba za ta iya sani ba. Duba kafin ka ƙetare; a lokacin gaggawa kira 112."
+   ],
+   [
+    "Rahotanni suna kaiwa ofishin gari ko 'yan sanda?",
+    "A'a. Don a gyara wani abu, tuntuɓi hukuma kai tsaye."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "uncontrolled": "mai zane, babu fitilun hanya",
+  "marked": "mai zane",
+  "unmarked": "marar zane",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ Mai tsibirin titi",
+  "lit": "💡 Mai haske",
+  "tactile": "🦯 Shimfiɗar taɓawa"
+ }
+}

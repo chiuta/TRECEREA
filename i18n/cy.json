@@ -1,0 +1,56 @@
+{
+ "tagline": "croesfannau cerddwyr heb oleuadau traffig",
+ "singular": "Croesfan",
+ "fields": {
+  "crossing": "Math",
+  "crossing:markings": "Marciau",
+  "crossing:island": "Ynys ganol",
+  "tactile_paving": "Palmant botymog",
+  "lit": "Wedi'i oleuo"
+ },
+ "reports": {
+  "ok": "✅ Marciau i'w gweld",
+  "faded": "🌫️ Marciau wedi pylu",
+  "blocked": "🚧 Golwg neu fynediad wedi'i rwystro"
+ },
+ "landing": {
+  "headline": "Ble gallwn ni groesi?",
+  "lead": "Croesfannau heb oleuadau traffig yn Rwmania, wedi'u marcio neu heb eu marcio, yn ôl OpenStreetMap. Nid ydynt wedi'u hidlo yn ôl pellter o ysgolion.",
+  "cards": [
+   [
+    "🌫️",
+    "Marciau wedi pylu?",
+    "Rhowch wybod am farciau wedi pylu neu olygfa wedi'i rhwystro."
+   ],
+   [
+    "🏝️",
+    "Manylion defnyddiol",
+    "Ynysoedd, goleuo a phalmant botymog, lle maent wedi'u tagio."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy croesfan ar y map yn ddiogel?",
+    "Ni all y map ddweud. Edrychwch cyn croesi; mewn argyfwng ffoniwch 112."
+   ],
+   [
+    "Ydy adroddiadau'n cyrraedd neuadd y dref neu'r heddlu?",
+    "Nac ydyn. I gael rhywbeth wedi'i drwsio, cysylltwch â'r awdurdodau'n uniongyrchol."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "uncontrolled": "wedi'i marcio, dim goleuadau traffig",
+  "marked": "wedi'i marcio",
+  "unmarked": "heb ei marcio",
+  "zebra": "sebra"
+ },
+ "filters": {
+  "island": "🏝️ Ag ynys",
+  "lit": "💡 Wedi'i oleuo",
+  "tactile": "🦯 Palmant botymog"
+ }
+}

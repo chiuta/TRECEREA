@@ -1,0 +1,56 @@
+{
+ "tagline": "pasos de peóns sen semáforo",
+ "singular": "Paso de peóns",
+ "fields": {
+  "crossing": "Tipo",
+  "crossing:markings": "Marcas viarias",
+  "crossing:island": "Illa central",
+  "tactile_paving": "Pavimento podotáctil",
+  "lit": "Iluminado"
+ },
+ "reports": {
+  "ok": "✅ Marcas visibles",
+  "faded": "🌫️ Marcas borrosas",
+  "blocked": "🚧 Visibilidade ou acceso bloqueados"
+ },
+ "landing": {
+  "headline": "Por onde podemos cruzar?",
+  "lead": "Pasos sen semáforo de Romanía, sinalizados ou non, segundo OpenStreetMap. Non se filtran pola distancia aos colexios.",
+  "cards": [
+   [
+    "🌫️",
+    "Marcas borrosas?",
+    "Comunica marcas borrosas ou visibilidade bloqueada."
+   ],
+   [
+    "🏝️",
+    "Detalles útiles",
+    "Illas, iluminación e pavimento podotáctil, onde estean etiquetados."
+   ]
+  ],
+  "faq": [
+   [
+    "É seguro un paso que sae no mapa?",
+    "O mapa non o pode saber. Mira antes de cruzar; en caso de emerxencia chama ao 112."
+   ],
+   [
+    "Chegan os avisos ao concello ou á policía?",
+    "Non. Para que se arranxe algo, contacta directamente coas autoridades."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "uncontrolled": "sinalizado, sen semáforo",
+  "marked": "sinalizado",
+  "unmarked": "sen sinalizar",
+  "zebra": "paso de cebra"
+ },
+ "filters": {
+  "island": "🏝️ Con illa",
+  "lit": "💡 Iluminado",
+  "tactile": "🦯 Pavimento podotáctil"
+ }
+}

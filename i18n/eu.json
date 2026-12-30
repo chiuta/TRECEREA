@@ -1,0 +1,56 @@
+{
+ "tagline": "semafororik gabeko oinezkoen pasabideak",
+ "singular": "Pasabidea",
+ "fields": {
+  "crossing": "Mota",
+  "crossing:markings": "Bide-markak",
+  "crossing:island": "Erdiko uhartea",
+  "tactile_paving": "Zoladura podotaktila",
+  "lit": "Argiztatua"
+ },
+ "reports": {
+  "ok": "✅ Markak ikusgai",
+  "faded": "🌫️ Markak ezabatuta",
+  "blocked": "🚧 Ikuspena edo sarbidea oztopatuta"
+ },
+ "landing": {
+  "headline": "Non zeharka dezakegu?",
+  "lead": "Errumaniako semafororik gabeko pasabideak, markatuak edo markatu gabeak, OpenStreetMap-en arabera. Ez daude eskoletarako distantziaren arabera iragazita.",
+  "cards": [
+   [
+    "🌫️",
+    "Markak ezabatuta?",
+    "Jakinarazi ezabatutako markak edo oztopatutako ikuspena."
+   ],
+   [
+    "🏝️",
+    "Xehetasun erabilgarriak",
+    "Uharteak, argiztapena eta zoladura podotaktila, etiketatuta dagoenean."
+   ]
+  ],
+  "faq": [
+   [
+    "Mapako pasabide bat segurua da?",
+    "Mapak ezin du jakin. Begiratu zeharkatu aurretik; larrialdi batean deitu 112ra."
+   ],
+   [
+    "Jakinarazpenak udaletxera edo poliziara iristen dira?",
+    "Ez. Zerbait konpon dezaten, jarri harremanetan zuzenean agintariekin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "uncontrolled": "markatua, semafororik gabe",
+  "marked": "markatua",
+  "unmarked": "markatu gabea",
+  "zebra": "zebrabidea"
+ },
+ "filters": {
+  "island": "🏝️ Uhartearekin",
+  "lit": "💡 Argiztatua",
+  "tactile": "🦯 Zoladura podotaktila"
+ }
+}

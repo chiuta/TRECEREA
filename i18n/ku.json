@@ -1,0 +1,56 @@
+{
+ "tagline": "derbasgehên peyayan ên bê çirayên trafîkê",
+ "singular": "Derbasgeh",
+ "fields": {
+  "crossing": "Cure",
+  "crossing:markings": "Nîşankirin",
+  "crossing:island": "Girava navîn",
+  "tactile_paving": "Rêya hestyarî ya erdê",
+  "lit": "Ronîkirî"
+ },
+ "reports": {
+  "ok": "✅ Xêz xuya ne",
+  "faded": "🌫️ Xêz kêm xuya dikin",
+  "blocked": "🚧 Dîtin an gihîştin asteng e"
+ },
+ "landing": {
+  "headline": "Em li ku dikarin derbas bibin?",
+  "lead": "Derbasgehên bê çirayên trafîkê li Romanyayê, bi xêz an bê xêz, li gorî OpenStreetMap. Ew li gorî dûrahiya ji dibistanan nayên parzûnkirin.",
+  "cards": [
+   [
+    "🌫️",
+    "Xêz winda dibin?",
+    "Xêzên kêmxuya an dîtina astengkirî ragihîne."
+   ],
+   [
+    "🏝️",
+    "Hûrguliyên bikêr",
+    "Girav, ronîkirin û rêya hestyarî, li cihên nîşankirî."
+   ]
+  ],
+  "faq": [
+   [
+    "Derbasgeheke li ser nexşeyê ewle ye?",
+    "Nexşe nikare vê bêje. Berî ku derbas bibî binêre; di rewşa awarte de telefonî 112 bike."
+   ],
+   [
+    "Ragihandin digihîjin şaredarî an polîsan?",
+    "Na. Ji bo ku tiştek were tamîrkirin, rasterast bi rayedaran re têkilî deyne."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "uncontrolled": "bi xêz, bê çirayên trafîkê",
+  "marked": "bi xêz",
+  "unmarked": "bê xêz",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ Bi girav",
+  "lit": "💡 Ronîkirî",
+  "tactile": "🦯 Rêya hestyarî"
+ }
+}

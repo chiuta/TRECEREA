@@ -1,0 +1,56 @@
+{
+ "tagline": "ibi ìsọdá ẹlẹ́sẹ̀ tí kò ní iná ìdarí ọkọ̀",
+ "singular": "Ibi ìsọdá",
+ "fields": {
+  "crossing": "Irú",
+  "crossing:markings": "Àwọn ìlà àmì",
+  "crossing:island": "Erékùṣù àárín títì",
+  "tactile_paving": "Ilẹ̀ atọ́nà tí a lè fọwọ́bà",
+  "lit": "Ó ní iná"
+ },
+ "reports": {
+  "ok": "✅ Àwọn ìlà àmì hàn",
+  "faded": "🌫️ Àwọn ìlà àmì ti ṣá",
+  "blocked": "🚧 A dí ìwò tàbí ọ̀nà"
+ },
+ "landing": {
+  "headline": "Níbo ni a ti lè sọdá?",
+  "lead": "Àwọn ibi ìsọdá tí kò ní iná ìdarí ọkọ̀ ní Romania, yálà a fi ìlà sàmì sí wọn tàbí a kò sàmì, gẹ́gẹ́ bí OpenStreetMap. A kò sẹ́ wọn ní ìbámu pẹ̀lú ìjìnnà sí ilé-ẹ̀kọ́.",
+  "cards": [
+   [
+    "🌫️",
+    "Àwọn ìlà àmì ti ṣá?",
+    "Jábọ̀ àwọn ìlà tó ti ṣá tàbí ìwò tí a dí."
+   ],
+   [
+    "🏝️",
+    "Àlàyé tó wúlò",
+    "Erékùṣù àárín títì, iná àti ilẹ̀ atọ́nà, níbi tí a sàmì sí wọn."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé ibi ìsọdá tó wà lórí máàpù wà láìléwu?",
+    "Máàpù náà kò lè sọ. Wò dáadáa kí o tó sọdá; ní pàjáwìrì, pe 112."
+   ],
+   [
+    "Ṣé ìjábọ̀ máa ń dé gbọ̀ngàn ìlú tàbí ọlọ́pàá?",
+    "Rárá. Kí a lè tún nǹkan ṣe, kàn sí àwọn aláṣẹ tààrà."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "uncontrolled": "ó ní ìlà àmì, kò ní iná ìdarí ọkọ̀",
+  "marked": "ó ní ìlà àmì",
+  "unmarked": "kò ní ìlà àmì",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ Pẹ̀lú erékùṣù àárín",
+  "lit": "💡 Ó ní iná",
+  "tactile": "🦯 Ilẹ̀ atọ́nà"
+ }
+}

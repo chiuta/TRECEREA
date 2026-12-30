@@ -1,0 +1,56 @@
+{
+ "tagline": "gangbrautir án umferðarljósa",
+ "singular": "Gangbraut",
+ "fields": {
+  "crossing": "Tegund",
+  "crossing:markings": "Merkingar",
+  "crossing:island": "Umferðareyja",
+  "tactile_paving": "Leiðarlínur",
+  "lit": "Upplýst"
+ },
+ "reports": {
+  "ok": "✅ Merkingar sjást",
+  "faded": "🌫️ Merkingar máðar",
+  "blocked": "🚧 Skyggt á útsýni eða aðgengi lokað"
+ },
+ "landing": {
+  "headline": "Hvar getum við farið yfir?",
+  "lead": "Gangbrautir án umferðarljósa í Rúmeníu, merktar eða ómerktar, samkvæmt OpenStreetMap. Þær eru ekki síaðar eftir fjarlægð frá skólum.",
+  "cards": [
+   [
+    "🌫️",
+    "Máðar merkingar?",
+    "Tilkynntu máðar merkingar eða skert útsýni."
+   ],
+   [
+    "🏝️",
+    "Gagnlegar upplýsingar",
+    "Umferðareyjur, lýsing og leiðarlínur, þar sem það er merkt."
+   ]
+  ],
+  "faq": [
+   [
+    "Er gangbraut á kortinu örugg?",
+    "Kortið getur ekki sagt til um það. Líttu í kringum þig áður en þú ferð yfir; í neyð hringdu í 112."
+   ],
+   [
+    "Berast tilkynningar til bæjaryfirvalda eða lögreglu?",
+    "Nei. Til að fá eitthvað lagað skaltu hafa beint samband við yfirvöld."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "uncontrolled": "merkt, án umferðarljósa",
+  "marked": "merkt",
+  "unmarked": "ómerkt",
+  "zebra": "sebrabraut"
+ },
+ "filters": {
+  "island": "🏝️ Með umferðareyju",
+  "lit": "💡 Upplýst",
+  "tactile": "🦯 Leiðarlínur"
+ }
+}

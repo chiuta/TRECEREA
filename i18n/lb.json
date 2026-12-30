@@ -1,0 +1,56 @@
+{
+ "tagline": "Foussgängeriwwergäng ouni Verkéiersluuchten",
+ "singular": "Iwwergank",
+ "fields": {
+  "crossing": "Typ",
+  "crossing:markings": "Markéierungen",
+  "crossing:island": "Mëttelinsel",
+  "tactile_paving": "Leetsystem um Buedem",
+  "lit": "Beliicht"
+ },
+ "reports": {
+  "ok": "✅ Markéierunge siichtbar",
+  "faded": "🌫️ Markéierunge verblatzt",
+  "blocked": "🚧 Siicht oder Zougang blockéiert"
+ },
+ "landing": {
+  "headline": "Wou kënne mir iwwer d'Strooss goen?",
+  "lead": "Iwwergäng ouni Verkéiersluuchten a Rumänien, markéiert oder net markéiert, no OpenStreetMap. Si ginn net no der Distanz zu Schoule gefiltert.",
+  "cards": [
+   [
+    "🌫️",
+    "Verblatzt Markéierungen?",
+    "Mellt verblatzt Markéierungen oder eng blockéiert Siicht."
+   ],
+   [
+    "🏝️",
+    "Nëtzlech Detailer",
+    "Inselen, Beliichtung a Leetsystem um Buedem, wou agedroen."
+   ]
+  ],
+  "faq": [
+   [
+    "Ass en Iwwergank op der Kaart sécher?",
+    "D'Kaart kann dat net soen. Kuckt, ier Dir iwwer d'Strooss gitt; am Noutfall rufft den 112 un."
+   ],
+   [
+    "Komme Meldungen op der Gemeng oder bei der Police un?",
+    "Nee. Fir datt eppes gefléckt gëtt, kontaktéiert d'Autoritéiten direkt."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "uncontrolled": "markéiert, ouni Verkéiersluuchten",
+  "marked": "markéiert",
+  "unmarked": "net markéiert",
+  "zebra": "Zebrasträifen"
+ },
+ "filters": {
+  "island": "🏝️ Mat Insel",
+  "lit": "💡 Beliicht",
+  "tactile": "🦯 Leetsystem um Buedem"
+ }
+}

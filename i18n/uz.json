@@ -1,0 +1,56 @@
+{
+ "tagline": "svetoforsiz piyodalar oʻtish joylari",
+ "singular": "Oʻtish joyi",
+ "fields": {
+  "crossing": "Turi",
+  "crossing:markings": "Yoʻl chiziqlari",
+  "crossing:island": "Xavfsizlik orolchasi",
+  "tactile_paving": "Taktil yoʻlak",
+  "lit": "Yoritilgan"
+ },
+ "reports": {
+  "ok": "✅ Chiziqlar koʻrinadi",
+  "faded": "🌫️ Chiziqlar oʻchib ketgan",
+  "blocked": "🚧 Koʻrinish yoki yoʻl toʻsilgan"
+ },
+ "landing": {
+  "headline": "Qayerdan kesib oʻtsak boʻladi?",
+  "lead": "Ruminiyadagi svetoforsiz oʻtish joylari, chiziqli yoki chiziqsiz, OpenStreetMap boʻyicha. Ular maktablargacha boʻlgan masofa boʻyicha filtrlanmagan.",
+  "cards": [
+   [
+    "🌫️",
+    "Chiziqlar oʻchib ketganmi?",
+    "Oʻchib ketgan chiziqlar yoki toʻsilgan koʻrinish haqida xabar bering."
+   ],
+   [
+    "🏝️",
+    "Foydali tafsilotlar",
+    "Belgilangan joylarda orolchalar, yoritish va taktil yoʻlak."
+   ]
+  ],
+  "faq": [
+   [
+    "Xaritadagi oʻtish joyi xavfsizmi?",
+    "Xarita buni ayta olmaydi. Oʻtishdan oldin atrofga qarang; favqulodda holatda 112 ga qoʻngʻiroq qiling."
+   ],
+   [
+    "Xabarlar hokimlik yoki politsiyaga yetib boradimi?",
+    "Yoʻq. Biror narsani tuzattirish uchun rasmiylarga toʻgʻridan-toʻgʻri murojaat qiling."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "uncontrolled": "chiziqli, svetoforsiz",
+  "marked": "chiziqli",
+  "unmarked": "chiziqsiz",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ Orolchali",
+  "lit": "💡 Yoritilgan",
+  "tactile": "🦯 Taktil yoʻlak"
+ }
+}
