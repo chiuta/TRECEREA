@@ -1,0 +1,56 @@
+{
+ "tagline": "fotgjengeroverganger uten trafikklys",
+ "singular": "Overgang",
+ "fields": {
+  "crossing": "Type",
+  "crossing:markings": "Oppmerking",
+  "crossing:island": "Trafikkøy",
+  "tactile_paving": "Ledelinjer",
+  "lit": "Belyst"
+ },
+ "reports": {
+  "ok": "✅ Synlig oppmerking",
+  "faded": "🌫️ Utvisket oppmerking",
+  "blocked": "🚧 Sikt eller atkomst sperret"
+ },
+ "landing": {
+  "headline": "Hvor kan vi krysse?",
+  "lead": "Overganger uten trafikklys i Romania, med eller uten oppmerking, ifølge OpenStreetMap. De er ikke filtrert etter avstand til skoler.",
+  "cards": [
+   [
+    "🌫️",
+    "Utvisket oppmerking?",
+    "Meld fra om utvisket oppmerking eller sperret sikt."
+   ],
+   [
+    "🏝️",
+    "Nyttige detaljer",
+    "Trafikkøyer, belysning og ledelinjer, der det er merket."
+   ]
+  ],
+  "faq": [
+   [
+    "Er en overgang på kartet trygg?",
+    "Det kan ikke kartet si. Se deg for før du krysser; ring 112 i nødstilfeller."
+   ],
+   [
+    "Når rapportene fram til kommunen eller politiet?",
+    "Nei. Kontakt myndighetene direkte for å få noe utbedret."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "uncontrolled": "merket, uten trafikklys",
+  "marked": "merket",
+  "unmarked": "umerket",
+  "zebra": "sebrastriper"
+ },
+ "filters": {
+  "island": "🏝️ Med trafikkøy",
+  "lit": "💡 Belyst",
+  "tactile": "🦯 Ledelinjer"
+ }
+}

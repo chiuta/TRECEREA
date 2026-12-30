@@ -1,0 +1,56 @@
+{
+ "tagline": "mga tawiran na walang ilaw-trapiko",
+ "singular": "Tawiran",
+ "fields": {
+  "crossing": "Uri",
+  "crossing:markings": "Mga marka",
+  "crossing:island": "Gitnang isla",
+  "tactile_paving": "Tactile paving",
+  "lit": "May ilaw"
+ },
+ "reports": {
+  "ok": "✅ Kita ang mga marka",
+  "faded": "🌫️ Kupas ang mga marka",
+  "blocked": "🚧 Nakaharang ang tanaw o daan"
+ },
+ "landing": {
+  "headline": "Saan tayo makakatawid?",
+  "lead": "Mga tawirang walang ilaw-trapiko sa Romania, may marka o wala, ayon sa OpenStreetMap. Hindi sinasala ang mga ito ayon sa layo sa mga paaralan.",
+  "cards": [
+   [
+    "🌫️",
+    "Kupas na marka?",
+    "Iulat ang kupas na marka o nakaharang na tanaw."
+   ],
+   [
+    "🏝️",
+    "Mga kapaki-pakinabang na detalye",
+    "Mga isla, ilaw at tactile paving, kung naka-tag."
+   ]
+  ],
+  "faq": [
+   [
+    "Ligtas ba ang tawiran sa mapa?",
+    "Hindi iyon masasabi ng mapa. Tumingin bago tumawid; sa emergency tumawag sa 112."
+   ],
+   [
+    "Umaabot ba sa munisipyo o pulis ang mga ulat?",
+    "Hindi. Para maipaayos ang isang bagay, direktang makipag-ugnayan sa mga awtoridad."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "uncontrolled": "may marka, walang ilaw-trapiko",
+  "marked": "may marka",
+  "unmarked": "walang marka",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ May isla",
+  "lit": "💡 May ilaw",
+  "tactile": "🦯 Tactile paving"
+ }
+}
