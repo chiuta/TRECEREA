@@ -1,0 +1,56 @@
+{
+ "tagline": "suojatiet ilman liikennevaloja",
+ "singular": "Suojatie",
+ "fields": {
+  "crossing": "Tyyppi",
+  "crossing:markings": "Merkinnät",
+  "crossing:island": "Keskisaareke",
+  "tactile_paving": "Opaslaatat",
+  "lit": "Valaistu"
+ },
+ "reports": {
+  "ok": "✅ Merkinnät näkyvät",
+  "faded": "🌫️ Merkinnät kuluneet",
+  "blocked": "🚧 Näkyvyys tai kulku estetty"
+ },
+ "landing": {
+  "headline": "Mistä voimme ylittää?",
+  "lead": "Romanian valottomat ylityspaikat, merkityt ja merkitsemättömät, OpenStreetMapin mukaan. Niitä ei suodateta koulujen etäisyyden mukaan.",
+  "cards": [
+   [
+    "🌫️",
+    "Kuluneet viivat?",
+    "Ilmoita kuluneista merkinnöistä tai näköesteestä."
+   ],
+   [
+    "🏝️",
+    "Hyödyllisiä tietoja",
+    "Saarekkeet, valaistus ja opaslaatat, jos merkitty."
+   ]
+  ],
+  "faq": [
+   [
+    "Onko kartan suojatie turvallinen?",
+    "Kartta ei voi kertoa sitä. Katso ennen ylittämistä; hätätilanteessa soita 112."
+   ],
+   [
+    "Meneekö ilmoitus kunnalle tai poliisille?",
+    "Ei. Korjausta varten ota yhteyttä suoraan viranomaisiin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "uncontrolled": "merkitty, ei valoja",
+  "marked": "merkitty",
+  "unmarked": "merkitsemätön",
+  "zebra": "seeprakaistat"
+ },
+ "filters": {
+  "island": "🏝️ Saarekkeellinen",
+  "lit": "💡 Valaistu",
+  "tactile": "🦯 Opaslaatat"
+ }
+}

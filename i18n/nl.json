@@ -1,0 +1,56 @@
+{
+ "tagline": "oversteekplaatsen zonder verkeerslicht",
+ "singular": "Oversteekplaats",
+ "fields": {
+  "crossing": "Type",
+  "crossing:markings": "Markering",
+  "crossing:island": "Middengeleider",
+  "tactile_paving": "Geleidelijnen",
+  "lit": "Verlicht"
+ },
+ "reports": {
+  "ok": "✅ Markering zichtbaar",
+  "faded": "🌫️ Markering vervaagd",
+  "blocked": "🚧 Zicht of toegang geblokkeerd"
+ },
+ "landing": {
+  "headline": "Waar kunnen we oversteken?",
+  "lead": "Oversteekplaatsen zonder verkeerslicht in Roemenië, met of zonder markering, volgens OpenStreetMap. Niet gefilterd op afstand tot scholen.",
+  "cards": [
+   [
+    "🌫️",
+    "Vervaagde strepen?",
+    "Meld vervaagde markering of geblokkeerd zicht."
+   ],
+   [
+    "🏝️",
+    "Nuttige details",
+    "Vluchtheuvels, verlichting en geleidelijnen, waar vastgelegd."
+   ]
+  ],
+  "faq": [
+   [
+    "Is een oversteekplaats op de kaart veilig?",
+    "Dat kan de kaart niet zeggen. Kijk uit voor je oversteekt; bel 112 in een noodgeval."
+   ],
+   [
+    "Komen meldingen bij gemeente of politie?",
+    "Nee. Neem voor herstel rechtstreeks contact op met de autoriteiten."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "uncontrolled": "gemarkeerd, zonder verkeerslicht",
+  "marked": "gemarkeerd",
+  "unmarked": "ongemarkeerd",
+  "zebra": "zebrapad"
+ },
+ "filters": {
+  "island": "🏝️ Met vluchtheuvel",
+  "lit": "💡 Verlicht",
+  "tactile": "🦯 Geleidelijnen"
+ }
+}

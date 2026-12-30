@@ -1,0 +1,56 @@
+{
+ "tagline": "trasrianta coisithe gan soilse tráchta",
+ "singular": "Trasrian",
+ "fields": {
+  "crossing": "Cineál",
+  "crossing:markings": "Marcanna",
+  "crossing:island": "Oileán lárnach",
+  "tactile_paving": "Pábháil thadhaill",
+  "lit": "Soilsithe"
+ },
+ "reports": {
+  "ok": "✅ Marcanna le feiceáil",
+  "faded": "🌫️ Marcanna tréigthe",
+  "blocked": "🚧 Radharc nó rochtain bactha"
+ },
+ "landing": {
+  "headline": "Cá bhféadfaimid trasnú?",
+  "lead": "Trasrianta gan soilse tráchta sa Rómáin, marcáilte nó gan marcáil, de réir OpenStreetMap. Ní scagtar iad de réir achair ó scoileanna.",
+  "cards": [
+   [
+    "🌫️",
+    "Marcanna tréigthe?",
+    "Tuairiscigh marcanna tréigthe nó radharc bactha."
+   ],
+   [
+    "🏝️",
+    "Sonraí úsáideacha",
+    "Oileáin, soilsiú agus pábháil thadhaill, áit a bhfuil siad marcáilte."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil trasrian ar an léarscáil sábháilte?",
+    "Ní féidir leis an léarscáil a rá. Féach sula dtrasnaíonn tú; in éigeandáil glaoigh ar 112."
+   ],
+   [
+    "An sroicheann tuairiscí halla an bhaile nó na gardaí?",
+    "Ní shroicheann. Chun rud a dheisiú, téigh i dteagmháil leis na húdaráis go díreach."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "uncontrolled": "marcáilte, gan soilse",
+  "marked": "marcáilte",
+  "unmarked": "gan marcáil",
+  "zebra": "trasrian séabra"
+ },
+ "filters": {
+  "island": "🏝️ Le hoileán",
+  "lit": "💡 Soilsithe",
+  "tactile": "🦯 Pábháil thadhaill"
+ }
+}

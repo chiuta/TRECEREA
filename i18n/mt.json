@@ -1,0 +1,56 @@
+{
+ "tagline": "qsim għall-persuni bla dwal tat-traffiku",
+ "singular": "Qsim",
+ "fields": {
+  "crossing": "Tip",
+  "crossing:markings": "Marki",
+  "crossing:island": "Gżira fin-nofs",
+  "tactile_paving": "Art tattili",
+  "lit": "Imdawwal"
+ },
+ "reports": {
+  "ok": "✅ Il-marki jidhru",
+  "faded": "🌫️ Marki mitfija",
+  "blocked": "🚧 Veduta jew aċċess imblukkati"
+ },
+ "landing": {
+  "headline": "Fejn nistgħu naqsmu?",
+  "lead": "Qsim bla dwal tat-traffiku fir-Rumanija, immarkat jew le, skont OpenStreetMap. Mhux iffiltrat skont id-distanza mill-iskejjel.",
+  "cards": [
+   [
+    "🌫️",
+    "Strixxi mitfija?",
+    "Irrapporta marki mitfija jew veduta mblukkata."
+   ],
+   [
+    "🏝️",
+    "Dettalji utli",
+    "Gżejjer, dawl u art tattili, fejn immarkati."
+   ]
+  ],
+  "faq": [
+   [
+    "Qsim fuq il-mappa huwa sikur?",
+    "Il-mappa ma tistax tgħid. Ħares qabel taqsam; f’emerġenza ċempel 112."
+   ],
+   [
+    "Ir-rapporti jaslu għand il-kunsill jew il-pulizija?",
+    "Le. Biex issewwi xi ħaġa, ikkuntattja direttament lill-awtoritajiet."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "uncontrolled": "immarkat, bla dwal",
+  "marked": "immarkat",
+  "unmarked": "mhux immarkat",
+  "zebra": "strixxi pedonali"
+ },
+ "filters": {
+  "island": "🏝️ Bi gżira",
+  "lit": "💡 Imdawwal",
+  "tactile": "🦯 Art tattili"
+ }
+}

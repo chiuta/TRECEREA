@@ -1,0 +1,56 @@
+{
+ "tagline": "pėsčiųjų perėjos be šviesoforo",
+ "singular": "Perėja",
+ "fields": {
+  "crossing": "Tipas",
+  "crossing:markings": "Ženklinimas",
+  "crossing:island": "Saugumo salelė",
+  "tactile_paving": "Liečiamosios juostos",
+  "lit": "Apšviesta"
+ },
+ "reports": {
+  "ok": "✅ Ženklinimas matomas",
+  "faded": "🌫️ Ženklinimas išblukęs",
+  "blocked": "🚧 Užstotas matomumas ar priėjimas"
+ },
+ "landing": {
+  "headline": "Kur galime pereiti?",
+  "lead": "Perėjos be šviesoforo Rumunijoje, paženklintos ar ne, pagal OpenStreetMap. Jos nefiltruojamos pagal atstumą iki mokyklų.",
+  "cards": [
+   [
+    "🌫️",
+    "Išblukusios linijos?",
+    "Praneškite apie išblukusį ženklinimą ar užstotą matomumą."
+   ],
+   [
+    "🏝️",
+    "Naudinga informacija",
+    "Salelės, apšvietimas ir liečiamosios juostos, kur pažymėta."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar žemėlapyje esanti perėja saugi?",
+    "Žemėlapis to nepasakys. Prieš eidami apsidairykite; nelaimės atveju skambinkite 112."
+   ],
+   [
+    "Ar pranešimai pasiekia savivaldybę ar policiją?",
+    "Ne. Dėl taisymo kreipkitės tiesiai į įstaigas."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "uncontrolled": "paženklinta, be šviesoforo",
+  "marked": "paženklinta",
+  "unmarked": "nepaženklinta",
+  "zebra": "zebras"
+ },
+ "filters": {
+  "island": "🏝️ Su salele",
+  "lit": "💡 Apšviesta",
+  "tactile": "🦯 Liečiamosios juostos"
+ }
+}

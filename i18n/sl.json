@@ -1,0 +1,56 @@
+{
+ "tagline": "prehodi za pešce brez semaforja",
+ "singular": "Prehod",
+ "fields": {
+  "crossing": "Vrsta",
+  "crossing:markings": "Označbe",
+  "crossing:island": "Prometni otok",
+  "tactile_paving": "Talne oznake za slepe",
+  "lit": "Osvetljeno"
+ },
+ "reports": {
+  "ok": "✅ Označbe vidne",
+  "faded": "🌫️ Označbe zbledele",
+  "blocked": "🚧 Oviran pogled ali dostop"
+ },
+ "landing": {
+  "headline": "Kje lahko prečkamo?",
+  "lead": "Prehodi brez semaforja v Romuniji, označeni ali neoznačeni, po OpenStreetMap. Niso filtrirani po oddaljenosti od šol.",
+  "cards": [
+   [
+    "🌫️",
+    "Zbledele črte?",
+    "Sporočite zbledele označbe ali oviran pogled."
+   ],
+   [
+    "🏝️",
+    "Uporabne podrobnosti",
+    "Otoki, osvetlitev in talne oznake, kjer je označeno."
+   ]
+  ],
+  "faq": [
+   [
+    "Je prehod na zemljevidu varen?",
+    "Zemljevid tega ne ve. Pred prečkanjem poglejte; v nujnem primeru pokličite 112."
+   ],
+   [
+    "Ali sporočila dosežejo občino ali policijo?",
+    "Ne. Za popravilo se obrnite neposredno na pristojne organe."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "uncontrolled": "označen, brez semaforja",
+  "marked": "označen",
+  "unmarked": "neoznačen",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ Z otokom",
+  "lit": "💡 Osvetljeno",
+  "tactile": "🦯 Talne oznake"
+ }
+}

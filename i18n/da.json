@@ -1,0 +1,56 @@
+{
+ "tagline": "fodgængerfelter uden lyssignal",
+ "singular": "Overgang",
+ "fields": {
+  "crossing": "Type",
+  "crossing:markings": "Afmærkning",
+  "crossing:island": "Midterhelle",
+  "tactile_paving": "Ledelinjer",
+  "lit": "Belyst"
+ },
+ "reports": {
+  "ok": "✅ Stribet og synligt",
+  "faded": "🌫️ Afmærkningen er slidt",
+  "blocked": "🚧 Udsyn eller adgang spærret"
+ },
+ "landing": {
+  "headline": "Hvor kan vi krydse?",
+  "lead": "Overgange uden lyssignal i Rumænien, med eller uden afmærkning, ifølge OpenStreetMap. De er ikke filtreret efter afstand til skoler.",
+  "cards": [
+   [
+    "🌫️",
+    "Slidte striber?",
+    "Indberet slidt afmærkning eller spærret udsyn."
+   ],
+   [
+    "🏝️",
+    "Nyttige detaljer",
+    "Heller, belysning og ledelinjer, hvor det er registreret."
+   ]
+  ],
+  "faq": [
+   [
+    "Er en overgang på kortet sikker?",
+    "Det kan kortet ikke sige. Se dig for, før du går over; ring 112 i nødstilfælde."
+   ],
+   [
+    "Når indberetninger frem til kommunen eller politiet?",
+    "Nej. Kontakt myndighederne direkte for at få noget repareret."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "uncontrolled": "afmærket, uden lyssignal",
+  "marked": "afmærket",
+  "unmarked": "uafmærket",
+  "zebra": "fodgængerfelt"
+ },
+ "filters": {
+  "island": "🏝️ Med helle",
+  "lit": "💡 Belyst",
+  "tactile": "🦯 Ledelinjer"
+ }
+}

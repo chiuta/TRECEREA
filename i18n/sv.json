@@ -1,0 +1,56 @@
+{
+ "tagline": "övergångsställen utan trafikljus",
+ "singular": "Övergång",
+ "fields": {
+  "crossing": "Typ",
+  "crossing:markings": "Markering",
+  "crossing:island": "Mittrefug",
+  "tactile_paving": "Ledstråk",
+  "lit": "Belyst"
+ },
+ "reports": {
+  "ok": "✅ Markeringen syns",
+  "faded": "🌫️ Markeringen är blek",
+  "blocked": "🚧 Sikt eller framkomlighet blockerad"
+ },
+ "landing": {
+  "headline": "Var kan vi gå över?",
+  "lead": "Övergångar utan trafikljus i Rumänien, målade eller omålade, enligt OpenStreetMap. De filtreras inte efter avstånd till skolor.",
+  "cards": [
+   [
+    "🌫️",
+    "Bleka streck?",
+    "Rapportera blek markering eller skymd sikt."
+   ],
+   [
+    "🏝️",
+    "Nyttiga detaljer",
+    "Refuger, belysning och ledstråk, där det är angivet."
+   ]
+  ],
+  "faq": [
+   [
+    "Är en övergång på kartan säker?",
+    "Det kan kartan inte avgöra. Se dig för innan du går; ring 112 i nödfall."
+   ],
+   [
+    "Når rapporterna kommunen eller polisen?",
+    "Nej. Kontakta myndigheterna direkt för att få något lagat."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "uncontrolled": "markerad, utan trafikljus",
+  "marked": "markerad",
+  "unmarked": "omarkerad",
+  "zebra": "övergångsställe med zebra"
+ },
+ "filters": {
+  "island": "🏝️ Med refug",
+  "lit": "💡 Belyst",
+  "tactile": "🦯 Ledstråk"
+ }
+}

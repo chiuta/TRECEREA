@@ -1,0 +1,56 @@
+{
+ "tagline": "gājēju pārejas bez luksofora",
+ "singular": "Pāreja",
+ "fields": {
+  "crossing": "Tips",
+  "crossing:markings": "Marķējums",
+  "crossing:island": "Drošības saliņa",
+  "tactile_paving": "Taktilās joslas",
+  "lit": "Apgaismots"
+ },
+ "reports": {
+  "ok": "✅ Marķējums redzams",
+  "faded": "🌫️ Marķējums izbalējis",
+  "blocked": "🚧 Aizsegts skats vai piekļuve"
+ },
+ "landing": {
+  "headline": "Kur varam šķērsot ielu?",
+  "lead": "Pārejas bez luksofora Rumānijā, marķētas vai nemarķētas, pēc OpenStreetMap. Tās netiek filtrētas pēc attāluma līdz skolām.",
+  "cards": [
+   [
+    "🌫️",
+    "Izbalējušas svītras?",
+    "Ziņo par izbalējušu marķējumu vai aizsegtu skatu."
+   ],
+   [
+    "🏝️",
+    "Noderīgas ziņas",
+    "Saliņas, apgaismojums un taktilās joslas, ja atzīmēts."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai kartē redzama pāreja ir droša?",
+    "Karte to nevar pateikt. Pirms šķērso, paskaties; ārkārtas gadījumā zvani 112."
+   ],
+   [
+    "Vai ziņojumi nonāk pašvaldībā vai policijā?",
+    "Nē. Lai kaut ko salabotu, sazinies tieši ar iestādēm."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "uncontrolled": "marķēta, bez luksofora",
+  "marked": "marķēta",
+  "unmarked": "nemarķēta",
+  "zebra": "zebra"
+ },
+ "filters": {
+  "island": "🏝️ Ar saliņu",
+  "lit": "💡 Apgaismots",
+  "tactile": "🦯 Taktilās joslas"
+ }
+}

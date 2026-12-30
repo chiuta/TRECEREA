@@ -1,0 +1,56 @@
+{
+ "tagline": "fooriga reguleerimata ülekäigurajad",
+ "singular": "Ülekäik",
+ "fields": {
+  "crossing": "Tüüp",
+  "crossing:markings": "Märgistus",
+  "crossing:island": "Ohutussaar",
+  "tactile_paving": "Reljeefsed juhtteed",
+  "lit": "Valgustatud"
+ },
+ "reports": {
+  "ok": "✅ Märgistus nähtav",
+  "faded": "🌫️ Märgistus kulunud",
+  "blocked": "🚧 Nähtavus või ligipääs tõkestatud"
+ },
+ "landing": {
+  "headline": "Kust saame üle minna?",
+  "lead": "Rumeenia foorita ülekäigud, märgistatud või märgistamata, OpenStreetMapi järgi. Neid ei filtreerita kauguse järgi koolidest.",
+  "cards": [
+   [
+    "🌫️",
+    "Kulunud triibud?",
+    "Teata kulunud märgistusest või varjatud vaatest."
+   ],
+   [
+    "🏝️",
+    "Kasulikud andmed",
+    "Ohutussaared, valgustus ja juhtteed, kui märgitud."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas kaardil olev ülekäik on ohutu?",
+    "Kaart ei oska öelda. Vaata enne ületamist ringi; hädaolukorras helista 112."
+   ],
+   [
+    "Kas teated jõuavad omavalitsuse või politseini?",
+    "Ei. Millegi parandamiseks pöördu otse ametivõimude poole."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "uncontrolled": "märgistatud, foorita",
+  "marked": "märgistatud",
+  "unmarked": "märgistamata",
+  "zebra": "sebra"
+ },
+ "filters": {
+  "island": "🏝️ Saarega",
+  "lit": "💡 Valgustatud",
+  "tactile": "🦯 Juhtteed"
+ }
+}
