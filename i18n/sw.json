@@ -1,0 +1,56 @@
+{
+ "tagline": "vivuko vya watembea kwa miguu visivyo na taa",
+ "singular": "Kivuko",
+ "fields": {
+  "crossing": "Aina",
+  "crossing:markings": "Michoro ya barabarani",
+  "crossing:island": "Kisiwa cha katikati",
+  "tactile_paving": "Vigae vya kuongoza kwa mguso",
+  "lit": "Una taa"
+ },
+ "reports": {
+  "ok": "✅ Michoro inaonekana",
+  "faded": "🌫️ Michoro imefifia",
+  "blocked": "🚧 Mwonekano au njia imezibwa"
+ },
+ "landing": {
+  "headline": "Tunaweza kuvuka wapi?",
+  "lead": "Vivuko visivyo na taa nchini Romania, vyenye michoro au visivyo, kwa mujibu wa OpenStreetMap. Havijachujwa kwa umbali kutoka shule.",
+  "cards": [
+   [
+    "🌫️",
+    "Michoro imefifia?",
+    "Ripoti michoro iliyofifia au mwonekano uliozibwa."
+   ],
+   [
+    "🏝️",
+    "Maelezo muhimu",
+    "Visiwa, taa na vigae vya kuongoza, pale vimewekwa."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, kivuko kilichoko kwenye ramani ni salama?",
+    "Ramani haiwezi kujua. Tazama kabla ya kuvuka; katika dharura piga 112."
+   ],
+   [
+    "Je, ripoti zinafika manispaa au polisi?",
+    "Hapana. Ili kitu kirekebishwe, wasiliana na mamlaka moja kwa moja."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "uncontrolled": "chenye michoro, bila taa",
+  "marked": "chenye michoro",
+  "unmarked": "bila michoro",
+  "zebra": "milia ya pundamilia"
+ },
+ "filters": {
+  "island": "🏝️ Chenye kisiwa",
+  "lit": "💡 Pana taa",
+  "tactile": "🦯 Vigae vya kuongoza"
+ }
+}
