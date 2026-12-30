@@ -1,0 +1,56 @@
+{
+ "tagline": "penyeberangan pejalan kaki tanpa lampu lalu lintas",
+ "singular": "Penyeberangan",
+ "fields": {
+  "crossing": "Jenis",
+  "crossing:markings": "Marka",
+  "crossing:island": "Pulau jalan",
+  "tactile_paving": "Ubin pemandu",
+  "lit": "Berpenerangan"
+ },
+ "reports": {
+  "ok": "✅ Marka terlihat",
+  "faded": "🌫️ Marka pudar",
+  "blocked": "🚧 Pandangan atau akses terhalang"
+ },
+ "landing": {
+  "headline": "Di mana kita bisa menyeberang?",
+  "lead": "Penyeberangan tanpa lampu lalu lintas di Rumania, bermarka atau tidak, menurut OpenStreetMap. Tidak disaring menurut jarak ke sekolah.",
+  "cards": [
+   [
+    "🌫️",
+    "Marka pudar?",
+    "Laporkan marka pudar atau pandangan terhalang."
+   ],
+   [
+    "🏝️",
+    "Detail berguna",
+    "Pulau jalan, penerangan, dan ubin pemandu, bila ditandai."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah penyeberangan di peta aman?",
+    "Peta tidak bisa memastikannya. Lihat dulu sebelum menyeberang; dalam keadaan darurat telepon 112."
+   ],
+   [
+    "Apakah laporan sampai ke pemerintah kota atau polisi?",
+    "Tidak. Agar sesuatu diperbaiki, hubungi pihak berwenang langsung."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "uncontrolled": "bermarka, tanpa lampu lalu lintas",
+  "marked": "bermarka",
+  "unmarked": "tanpa marka",
+  "zebra": "zebra cross"
+ },
+ "filters": {
+  "island": "🏝️ Ada pulau jalan",
+  "lit": "💡 Berpenerangan",
+  "tactile": "🦯 Ubin pemandu"
+ }
+}
