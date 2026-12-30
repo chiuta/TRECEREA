@@ -1,0 +1,56 @@
+{
+ "tagline": "passos de vianants sense semàfor",
+ "singular": "Pas",
+ "fields": {
+  "crossing": "Tipus",
+  "crossing:markings": "Senyalització",
+  "crossing:island": "Illeta central",
+  "tactile_paving": "Paviment tàctil",
+  "lit": "Il·luminat"
+ },
+ "reports": {
+  "ok": "✅ Marques visibles",
+  "faded": "🌫️ Marques esborrades",
+  "blocked": "🚧 Visibilitat o pas bloquejats"
+ },
+ "landing": {
+  "headline": "Per on travesso?",
+  "lead": "Passos sense semàfor a Romania, amb marques o sense, segons OpenStreetMap. No es filtren per distància a les escoles.",
+  "cards": [
+   [
+    "🌫️",
+    "Marques esborrades?",
+    "Informeu de marques esborrades o visibilitat tapada."
+   ],
+   [
+    "🏝️",
+    "Detalls útils",
+    "Illeta, il·luminació i paviment tàctil, on estigui marcat."
+   ]
+  ],
+  "faq": [
+   [
+    "Els passos del mapa són segurs?",
+    "El mapa no ho pot saber. Mireu abans de travessar; en cas d'urgència, truqueu al 112."
+   ],
+   [
+    "L'avís arriba a l'ajuntament o a la policia?",
+    "No. Per a una reparació, contacteu directament les autoritats."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "uncontrolled": "marcat, sense semàfor",
+  "marked": "marcat",
+  "unmarked": "sense marques",
+  "zebra": "pas zebra"
+ },
+ "filters": {
+  "island": "🏝️ Amb illeta",
+  "lit": "💡 Il·luminat",
+  "tactile": "🦯 Paviment tàctil"
+ }
+}
