@@ -1,0 +1,56 @@
+{
+ "tagline": "lintasan pejalan kaki tanpa lampu isyarat",
+ "singular": "Lintasan",
+ "fields": {
+  "crossing": "Jenis",
+  "crossing:markings": "Tanda jalan",
+  "crossing:island": "Pulau pemisah",
+  "tactile_paving": "Jubin taktil",
+  "lit": "Berlampu"
+ },
+ "reports": {
+  "ok": "✅ Tanda jelas",
+  "faded": "🌫️ Tanda pudar",
+  "blocked": "🚧 Pandangan atau laluan terhalang"
+ },
+ "landing": {
+  "headline": "Di mana saya melintas?",
+  "lead": "Lintasan tanpa lampu isyarat di Romania, bertanda atau tidak, menurut OpenStreetMap. Ia tidak ditapis mengikut jarak ke sekolah.",
+  "cards": [
+   [
+    "🌫️",
+    "Tanda pudar?",
+    "Laporkan tanda pudar atau pandangan terhalang."
+   ],
+   [
+    "🏝️",
+    "Butiran berguna",
+    "Pulau pemisah, lampu dan jubin taktil, jika ditandakan."
+   ]
+  ],
+  "faq": [
+   [
+    "Adakah lintasan di peta selamat?",
+    "Peta tidak dapat tahu. Lihat sebelum melintas; dalam kecemasan telefon 112."
+   ],
+   [
+    "Adakah laporan sampai ke majlis bandaran atau polis?",
+    "Tidak. Untuk pembaikan, hubungi pihak berkuasa terus."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad",
+  "uncontrolled": "bertanda, tanpa lampu",
+  "marked": "bertanda",
+  "unmarked": "tanpa tanda",
+  "zebra": "lintasan zebra"
+ },
+ "filters": {
+  "island": "🏝️ Ada pulau",
+  "lit": "💡 Berlampu",
+  "tactile": "🦯 Jubin taktil"
+ }
+}
