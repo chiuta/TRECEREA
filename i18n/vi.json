@@ -1,0 +1,56 @@
+{
+ "tagline": "lối sang đường không có đèn giao thông",
+ "singular": "Lối sang đường",
+ "fields": {
+  "crossing": "Loại",
+  "crossing:markings": "Vạch kẻ",
+  "crossing:island": "Đảo giữa đường",
+  "tactile_paving": "Gạch dẫn đường",
+  "lit": "Có đèn"
+ },
+ "reports": {
+  "ok": "✅ Vạch còn rõ",
+  "faded": "🌫️ Vạch đã mờ",
+  "blocked": "🚧 Bị che hoặc chắn lối"
+ },
+ "landing": {
+  "headline": "Sang đường ở đâu?",
+  "lead": "Lối sang đường không đèn ở Romania, có hoặc không có vạch, theo OpenStreetMap. Chúng không được lọc theo khoảng cách đến trường học.",
+  "cards": [
+   [
+    "🌫️",
+    "Vạch mờ?",
+    "Báo vạch mờ hoặc tầm nhìn bị che."
+   ],
+   [
+    "🏝️",
+    "Chi tiết hữu ích",
+    "Đảo giữa đường, chiếu sáng và gạch dẫn đường, nơi được gắn thẻ."
+   ]
+  ],
+  "faq": [
+   [
+    "Lối sang đường trên bản đồ có an toàn?",
+    "Bản đồ không thể biết. Hãy quan sát trước khi qua; khi khẩn cấp gọi 112."
+   ],
+   [
+    "Báo cáo có đến tòa thị chính hay công an không?",
+    "Không. Muốn được sửa, hãy liên hệ trực tiếp chính quyền."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "uncontrolled": "có vạch, không đèn",
+  "marked": "có vạch",
+  "unmarked": "không vạch",
+  "zebra": "vạch ngựa vằn"
+ },
+ "filters": {
+  "island": "🏝️ Có đảo giữa",
+  "lit": "💡 Có đèn",
+  "tactile": "🦯 Gạch dẫn đường"
+ }
+}
